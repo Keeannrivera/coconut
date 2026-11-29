@@ -1,0 +1,334 @@
+         @media print {
+            #sidebarMenu, .btn, .border-bottom, .search-wrapper { 
+                display: none ; 
+            }
+            
+            table th:last-child, 
+            table td:last-child { 
+                display: none ; 
+            }
+
+            main { width: 100%; margin: 0; padding: 0; }
+            .card { border: 1px solid #ddd !important; box-shadow: none }
+            .detail-section { border-left: 4px solid #28a745}
+            .table-responsive { overflow: visible; }
+        
+            thead { display: table-header-group; }
+            tfoot { display: table-footer-group; }
+            table, tbody, tr, td, th { page-break-inside: avoid; }
+            tr { page-break-after: auto; }
+        }
+        .image-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+        .gallery-image {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            aspect-ratio: 1;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .search-wrapper { position: relative; }
+        .search-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #6c757d; pointer-events: none; }
+        .search-input { padding-left: 45px; border-radius: 10px; border: 1px solid #dee2e6; height: 50px; }
+
+        .gallery-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .detail-section {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #28a745;
+        }
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+        .detail-label {
+            font-weight: 600;
+            color: #555;
+            min-width: 150px;
+        }
+        .detail-value {
+            color: #333;
+            text-align: right;
+            flex-grow: 1;
+        }
+        .modal-body {
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+        .modal-header {
+            border-bottom: 2px solid #28a745;
+        }
+        
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #28a745;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #28a745;
+        }
+        .gallery-image {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #f8f9fa;
+            border: 2px solid #dee2e6;
+            aspect-ratio: 1;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .gallery-image:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 15px rgba(40, 167, 69, 0.3);
+            border-color: #28a745;
+        }
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .image-viewer-modal .modal-body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 !important;
+            background: #000;
+        }
+        .image-viewer-modal img {
+            max-width: 100%;
+            max-height: 75vh;
+            object-fit: contain;
+        }
+
+        .report-section .report-key {
+            font-weight: 600;
+            color: #343a40;
+        }
+        .report-section .report-value {
+            color: #212529;
+            min-width: 200px;
+            text-align: right;
+        }
+        .report-section .badge {
+            font-size: 0.95rem;
+            padding: 0.45rem 0.6rem;
+        }
+        .modal-header .modal-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .modal-header .modal-title::before {
+            content: '\1F4C4'; 
+        }
+        .report-section .card-header { background: #f8f9fa; }
+
+        /* Farmer monitoring history modal */
+        #reportHistoryTable tr.clickable-row { cursor: pointer; }
+        #reportHistoryTable tr.clickable-row:hover { background-color: #d8f3dc; }
+        .visit-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            background: linear-gradient(135deg, #157347, #198754);
+            color: white;
+            white-space: nowrap;
+        }
+        .status {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .status-good { background: #d1f5dd; color: #137333; }
+        .status-risk { background: #fff4cc; color: #8a6d00; }
+        .status-critical { background: #f8d7da; color: #842029; }
+        .status-default { background: #e9ecef; color: #495057; }
+
+        #farmerHistoryBody .record-modal-section { margin-bottom: 24px; }
+        #farmerHistoryBody .record-modal-section:last-child { margin-bottom: 0; }
+        #farmerHistoryBody .record-modal-section-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 12px;
+            color: #198754;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+        }
+        #farmerHistoryBody .record-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        #farmerHistoryBody .record-detail-item {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 12px 16px;
+        }
+        #farmerHistoryBody .record-detail-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #6c757d;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        #farmerHistoryBody .record-detail-value {
+            font-size: 15px;
+            color: #212529;
+            font-weight: 500;
+            word-break: break-word;
+        }
+        #farmerHistoryBody .record-modal-notes {
+            margin: 0;
+            padding: 14px 16px;
+            background: #f8f9fa;
+            border-left: 4px solid #198754;
+            border-radius: 8px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+        #farmerHistoryBody .record-modal-photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 10px;
+        }
+        #farmerHistoryBody .record-modal-photo-grid img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: zoom-in;
+        }
+        .farmer-modal-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .history-visit {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 14px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        .history-visit:last-child { margin-bottom: 0; }
+        .history-visit-head {
+            background: linear-gradient(135deg, #157347, #198754);
+            color: white;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .history-visit-num { font-weight: 700; font-size: 15px; white-space: nowrap; }
+        .history-visit-date { opacity: 0.92; font-size: 13px; }
+        .history-visit-head .status { background: rgba(255,255,255,0.22); color: white; }
+        .history-visit-head .btn { text-transform: none; letter-spacing: normal; padding: 0.25rem 0.6rem; font-size: 0.8rem; }
+        .history-visit-body { padding: 20px; }
+        .history-visit-body .record-modal-section { margin-bottom: 16px; }
+        .history-visit-body .record-modal-section-title { font-size: 13px; margin-bottom: 10px; }
+        .history-visit-body .record-detail-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+        .history-visit-body .record-detail-item { padding: 10px 14px; }
+        .history-empty { text-align: center; padding: 40px; color: #6c757d; }
+
+        /* Visit list (click farmer -> pick a visit) */
+        .history-visit-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .history-visit-list-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            width: 100%;
+            text-align: left;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-left: 4px solid #198754;
+            border-radius: 12px;
+            padding: 14px 18px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #212529;
+            font-family: inherit;
+            font-size: 14px;
+        }
+        .history-visit-list-row:hover {
+            background: linear-gradient(135deg, #d8f3dc, #f0fbf1);
+            border-color: #198754;
+            transform: translateX(4px);
+        }
+        .history-visit-list-row .history-visit-num {
+            font-weight: 700;
+            color: #198754;
+        }
+        .history-visit-list-row .history-visit-date {
+            color: #6c757d;
+            font-size: 13px;
+            margin-left: auto;
+        }
+        .history-visit-list-row .status {
+            margin-left: 6px;
+        }
+        .history-visit-arrow {
+            font-size: 20px;
+            color: #198754;
+            font-weight: 700;
+            margin-left: 6px;
+        }
+
+        /* Modal layering fix:
+           The fixed sidebar (z-index 10; mobile 1100) and the mobile sidebar
+           toggle (z-index 1200) sit above Bootstrap's default modal stacking
+           (1055/backdrop 1050), so an open modal can appear behind them.
+           Raise every modal + backdrop above all page chrome. Painting order
+           among stacked modals is handled by bringModalToFront(). */
+        .modal {
+            --bs-modal-zindex: 1340;
+            z-index: 1340 !important;
+        }
+        .modal-backdrop {
+            --bs-backdrop-zindex: 1330;
+            z-index: 1330 !important;
+        }
